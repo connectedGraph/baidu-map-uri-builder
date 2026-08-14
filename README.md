@@ -35,19 +35,19 @@ python generate.py pois.example.json index.html
 
 ```json
 {
-  "center": { "lat": 39.9087, "lng": 116.3975 },
+  "center": { "lat": 29.8730, "lng": 121.5450 },
   "keywords": ["地标", "景点"],
   "pois": [
     {
-      "name": "天安门广场",
-      "address": "北京市东城区长安街",
-      "lat": 39.9032,
-      "lng": 116.3913,
+      "name": "宁波鼓楼",
+      "address": "宁波市海曙区公园路2号",
+      "lat": 29.8788,
+      "lng": 121.5467,
       "uid": "demo_uid_001",
       "keyword": "地标",
-      "area": "东城区",
-      "city": "北京市",
-      "tag": "地标;广场"
+      "area": "海曙区",
+      "city": "宁波市",
+      "tag": "地标;城墙"
     }
   ]
 }
@@ -80,7 +80,7 @@ python generate.py pois.example.json index.html
 
 ## 免责声明
 
-`pois.example.json` 中的 POI 为北京公共地标，坐标与 `uid` 均为占位近似值，仅供演示，请替换为你自己的真实数据。
+`pois.example.json` 中的 POI 为宁波的公共地标（天一阁/鼓楼/老外滩等），坐标为近似值、`uid` 为占位符，仅供演示 URL 结构，请替换为你自己的真实数据。
 
 ## License
 

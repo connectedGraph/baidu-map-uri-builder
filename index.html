@@ -65,7 +65,7 @@
 <body>
 <div class="wrap">
   <h1>百度地图跳转落地页</h1>
-  <p class="sub">纯静态单文件 · 免 AK · 数据内联（<span id="total">6</span> 个 POI）· 坐标 bd09ll</p>
+  <p class="sub">纯静态单文件 · 免 AK · 数据内联（<span id="total">8</span> 个 POI）· 坐标 bd09ll</p>
 
   <!-- 微信桥调试面板 -->
   <div class="card debug">
@@ -123,9 +123,9 @@
 </div>
 
 <script>
-var POIS = [{"name":"天安门广场","address":"北京市东城区长安街","lat":39.9032,"lng":116.3913,"uid":"demo_uid_001","keyword":"地标","area":"东城区","city":"北京市","tag":"地标;广场"},{"name":"故宫博物院","address":"北京市东城区景山前街4号","lat":39.9163,"lng":116.3972,"uid":"demo_uid_002","keyword":"景点","area":"东城区","city":"北京市","tag":"景点;博物馆"},{"name":"王府井步行街","address":"北京市东城区王府井大街","lat":39.9097,"lng":116.4109,"uid":"demo_uid_003","keyword":"购物","area":"东城区","city":"北京市","tag":"购物;商圈"},{"name":"前门大街","address":"北京市东城区前门大街","lat":39.899,"lng":116.397,"uid":"demo_uid_004","keyword":"购物","area":"东城区","city":"北京市","tag":"购物;街区"},{"name":"中国国家博物馆","address":"北京市东城区东长安街16号","lat":39.905,"lng":116.395,"uid":"demo_uid_005","keyword":"景点","area":"东城区","city":"北京市","tag":"景点;博物馆"},{"name":"北海公园","address":"北京市西城区文津街1号","lat":39.9254,"lng":116.3893,"uid":"demo_uid_006","keyword":"景点","area":"西城区","city":"北京市","tag":"景点;公园"}];
-var KEYWORDS = ["地标", "景点", "购物", "餐饮"];
-var CENTER = {"lat": 39.9087, "lng": 116.3975};
+var POIS = [{"name":"天一阁博物院","address":"宁波市海曙区天一街10号","lat":29.8736,"lng":121.5394,"uid":"demo_uid_001","keyword":"景点","area":"海曙区","city":"宁波市","tag":"景点;博物馆"},{"name":"宁波鼓楼","address":"宁波市海曙区公园路2号","lat":29.8788,"lng":121.5467,"uid":"demo_uid_002","keyword":"地标","area":"海曙区","city":"宁波市","tag":"地标;城墙"},{"name":"老外滩","address":"宁波市江北区中马路","lat":29.891,"lng":121.555,"uid":"demo_uid_003","keyword":"街区","area":"江北区","city":"宁波市","tag":"街区;夜景"},{"name":"月湖公园","address":"宁波市海曙区镇明路","lat":29.873,"lng":121.54,"uid":"demo_uid_004","keyword":"景点","area":"海曙区","city":"宁波市","tag":"景点;公园"},{"name":"宁波博物馆","address":"宁波市鄞州区首南中路1000号","lat":29.817,"lng":121.539,"uid":"demo_uid_005","keyword":"景点","area":"鄞州区","city":"宁波市","tag":"景点;博物馆"},{"name":"南塘老街","address":"宁波市海曙区南塘河街","lat":29.852,"lng":121.538,"uid":"demo_uid_006","keyword":"街区","area":"海曙区","city":"宁波市","tag":"街区;美食"},{"name":"天一广场","address":"宁波市海曙区中山东路188号","lat":29.8705,"lng":121.551,"uid":"demo_uid_007","keyword":"商圈","area":"海曙区","city":"宁波市","tag":"商圈;购物"},{"name":"东钱湖旅游度假区","address":"宁波市鄞州区东钱湖镇","lat":29.8,"lng":121.67,"uid":"demo_uid_008","keyword":"景点","area":"鄞州区","city":"宁波市","tag":"景点;湖泊"}];
+var KEYWORDS = ["地标", "景点", "商圈", "街区"];
+var CENTER = {"lat": 29.873, "lng": 121.545};
 var selectedKw = [];
 var page = 1, pageSize = 15;
 
